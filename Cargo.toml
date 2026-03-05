@@ -1,0 +1,24 @@
+[package]
+name = "ramt"
+version = "0.2.0"
+edition = "2024"
+authors = ["Simon Rowe"]
+repository = "https://github.com/wiremoons/ramt"
+license = "MIT"
+description = "Rust Acronym Management Tool (RAMT) manages a SQLite database of acronyms."
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[profile.release]
+strip = true  # Automatically strip symbols from the binary.
+opt-level = "z"  # Optimize for size.
+lto = true  # Link time optimisations
+panic = "abort" # removes the need for extra unwinding code
+
+[dependencies]
+rusqlite = { version = "0.31.0", features = ["bundled"] }
+chrono = "0.4.37" # obtain date and time of build
+
+[build-dependencies]
+chrono = "0.4.37" # obtain date and time of build 
+rustc_version = "0.4.0" # obtains 'rustc' version used for build
