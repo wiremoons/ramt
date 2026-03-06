@@ -2,8 +2,8 @@ use chrono::{DateTime, Local};
 use rustc_version::version;
 
 // The `build.rs` is used to:
-// 1. Used to generate a date and timestamp each time the application is compiled.
-// 2. Capture the `rustc` compile used to build the application.
+// 1. Generate a date and timestamp each time the application is compiled;
+// 2. Capture the `rustc` compiler used to build the application.
 //
 // Note: Cargo sets several environment variables when build scripts are run one
 // of which is: OUT_DIR  which is unique to the package when built. See 'The
@@ -20,7 +20,7 @@ use rustc_version::version;
 // Filename created is: 'rustcversion.txt'
 // File contents example: ''
 //
-// To view output when is run use 'cargo' with extra '-vv' switch
+// To view output when 'build.rs' is run, use 'cargo' with extra '-vv' switch
 
 fn main() {
     // uncomment below to re-run if file is changed
