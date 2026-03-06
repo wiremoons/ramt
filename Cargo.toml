@@ -16,9 +16,9 @@ lto = true  # Link time optimisations
 panic = "abort" # removes the need for extra unwinding code
 
 [dependencies]
-rusqlite = { version = "0.31.0", features = ["bundled"] }
-chrono = "0.4.37" # obtain date and time of build
+rusqlite = { version = "0.38.0", features = ["bundled"] }
+chrono = "0.4.44" # obtain date and time of build
 
 [build-dependencies]
-chrono = "0.4.37" # obtain date and time of build 
-rustc_version = "0.4.0" # obtains 'rustc' version used for build
+chrono = "0.4.44" # obtain date and time of build 
+rustc_version = "0.4.1" # obtains 'rustc' version used for build
